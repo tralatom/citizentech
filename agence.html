@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agence | CitizenTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="CitizenTech"><span class="brand-mark">CT</span><span class="brand-text">CitizenTech</span></a>
+        <button class="mobile-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="internet-sans-crainte.html" data-i18n="nav.isc">Internet Sans Crainte</a>
+          <a href="autres-ressources.html" data-i18n="nav.catalog">STEM et autres programmes</a>
+          <a href="agence.html" data-i18n="nav.agency">Agence</a>
+          <span class="nav-split" aria-hidden="true"></span>
+          <a class="nav-secondary" href="actualites.html" data-i18n="nav.news">Actualités</a>
+          <a class="nav-secondary" href="qui-sommes-nous.html" data-i18n="nav.about">Qui sommes-nous</a>
+        </nav>
+        <div class="nav-right">
+          <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language"><span data-i18n="lang.label">EN</span></button>
+          <a href="#contact" class="btn btn-nav" data-i18n="nav.contact">Nous contacter</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero-grid">
+          <div class="page-hero-content reveal">
+            <p class="page-chip" data-i18n="page.agency.chip">Professionnel</p>
+            <h1 data-i18n="page.agency.title">Agence CitizenTech</h1>
+            <p class="page-lead" data-i18n="page.agency.lead">Conception, production et diffusion de programmes à impact pour vos publics.</p>
+          </div>
+          <figure class="page-hero-media reveal"><img src="assets/images/image-2.jpeg" alt="Agence digitale CitizenTech" /></figure>
+        </div>
+      </section>
+
+      <section class="trust-band">
+        <div class="container reveal">
+          <h2 class="trust-title" data-i18n="trust.title">Ils nous font confiance :</h2>
+          <div
+            id="agency-logo-marquee"
+            class="logo-marquee"
+            aria-label="Bandeau de logos partenaires agence"
+            data-logos-src="assets/images/logos/logos-agence.json"
+          ></div>
+        </div>
+      </section>
+
+      <section class="page-content">
+        <div class="container reveal">
+          <h2 data-i18n="page.agency.h2">Ce que nous faisons</h2>
+          <div class="page-grid agency-main-grid">
+            <article class="page-card hover-tilt">
+              <h3 data-i18n="page.agency.c1t">Campagnes de sensibilisation</h3>
+              <p data-i18n="page.agency.c1p">Conception et diffusion de campagnes pédagogiques pour sensibiliser efficacement vos publics à grande échelle.</p>
+            </article>
+            <article class="page-card hover-tilt">
+              <h3 data-i18n="page.agency.c2t">Parcours pédagogiques et serious games</h3>
+              <p data-i18n="page.agency.c2p">Création de parcours d'apprentissage interactifs et de serious games adaptés à vos objectifs éducatifs.</p>
+            </article>
+            <article class="page-card hover-tilt">
+              <h3 data-i18n="page.agency.c3t">Production audiovisuelle</h3>
+              <p data-i18n="page.agency.c3p">Production de vidéos, capsules et formats narratifs pour renforcer l'impact de vos dispositifs de communication.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-content">
+        <div class="container reveal">
+          <h2 data-i18n="page.agency.examples.h2">Exemples de campagnes</h2>
+          <div class="page-grid">
+            <article class="page-card hover-tilt">
+              <h3 data-i18n="page.agency.examples.c1t">Campagne Samsung</h3>
+              <p data-i18n="page.agency.examples.c1p">Mon premier téléphone.</p>
+            </article>
+            <article class="page-card hover-tilt">
+              <h3 data-i18n="page.agency.examples.c2t">Campagne Amazon Future Engineer</h3>
+              <p data-i18n="page.agency.examples.c2p">Programme Citizen Code.</p>
+            </article>
+            <article class="page-card hover-tilt">
+              <h3 data-i18n="page.agency.examples.c3t">Programme audiovisuel MAIF</h3>
+              <figure class="campaign-visual">
+                <img src="assets/images/Visuels agence/maif-ca-y-est-je-suis-prof.png" alt="Visuel campagne MAIF Ça y est, je suis prof !" />
+              </figure>
+              <p data-i18n="page.agency.examples.c3p">Campagne de série audiovisuelle « Ça y est, je suis prof ! » pour la MAIF. 28 épisodes.</p>
+              <a
+                class="page-link"
+                href="https://www.youtube.com/playlist?list=PLHWGfQmqyWtYz6u4jz5I4VufpntYrucGd"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="page.agency.examples.c3btn"
+                >Voir les vidéos</a
+              >
+            </article>
+            <article class="page-card hover-tilt">
+              <h3 data-i18n="page.agency.examples.c4t">Campagne Voyageurs et citoyens SNCF</h3>
+              <p data-i18n="page.agency.examples.c4p">Quatre campagnes réalisées pour la SNCF sur des thématiques éducatives.</p>
+            </article>
+            <article class="page-card hover-tilt">
+              <h3 data-i18n="page.agency.examples.c5t">Production audiovisuelle pour Canal+</h3>
+              <p data-i18n="page.agency.examples.c5p">Programme Culture des codes.</p>
+            </article>
+            <article class="page-card hover-tilt">
+              <h3 data-i18n="page.agency.examples.c6t">Plateforme LMS éducative pour Bayard Milan</h3>
+              <p data-i18n="page.agency.examples.c6p">Conception d'une plateforme LMS éducative pour structurer, diffuser et piloter les parcours du groupe Bayard Milan.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="cta">
+        <div class="container cta-content reveal">
+          <h2 data-i18n="cta.title">Agissons ensemble</h2>
+          <p data-i18n="page.agency.contact">Contactez-nous pour cadrer votre projet et construire un dispositif sur mesure.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="mailto:contact@citizentech.fr" data-i18n="cta.cta1">Nous contacter</a><a class="btn btn-outline" href="qui-sommes-nous.html" data-i18n="cta.cta2">Qui sommes-nous</a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-bottom"><p data-i18n="footer.copy">© 2026 CitizenTech. Tous droits réservés.</p><p>X · LinkedIn · YouTube · Facebook</p></div></footer>
+    <script src="scripts/i18n.js"></script><script src="scripts/logos.js"></script><script src="scripts/effects.js"></script>
+  </body>
+</html>

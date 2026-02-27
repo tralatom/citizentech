@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CitizenTech | Éducation numérique & programmes à impact</title>
+    <meta
+      name="description"
+      content="CitizenTech accompagne les jeunes, les familles et les institutions avec des programmes éducatifs et des dispositifs digitaux à impact."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="CitizenTech">
+          <span class="brand-mark">CT</span>
+          <span class="brand-text">CitizenTech</span>
+        </a>
+
+        <button class="mobile-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="internet-sans-crainte.html" data-i18n="nav.isc">Internet Sans Crainte</a>
+          <a href="autres-ressources.html" data-i18n="nav.catalog">STEM et autres programmes</a>
+          <a href="agence.html" data-i18n="nav.agency">Agence</a>
+          <span class="nav-split" aria-hidden="true"></span>
+          <a class="nav-secondary" href="actualites.html" data-i18n="nav.news">Actualités</a>
+          <a class="nav-secondary" href="qui-sommes-nous.html" data-i18n="nav.about">Qui sommes-nous</a>
+        </nav>
+
+        <div class="nav-right">
+          <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language">
+            <span data-i18n="lang.label">EN</span>
+          </button>
+          <a href="agence.html#contact" class="btn btn-nav" data-i18n="nav.contact">Nous contacter</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="overline" data-i18n="hero.tag">TRALALERE devient Citizen Tech</p>
+            <h1 data-i18n="hero.title">Le numérique, en toute confiance</h1>
+            <p class="hero-copy" data-i18n="hero.copy">
+              CitizenTech accompagne les citoyens, les éducateurs et les organisations dans leurs usages numériques
+              responsables partout en France et en Europe.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="agence.html#contact" data-i18n="hero.cta1">Nous contacter</a>
+            </div>
+          </div>
+          <figure class="hero-media reveal">
+            <video autoplay muted loop playsinline preload="metadata">
+              <source
+                src="assets/images/tralalere_A_young_Black_teenage_girl_wearing_a_blue_sweatshir_fc1fe06f-75f7-4463-af57-3ece032e98a3_2.mp4"
+                type="video/mp4"
+              />
+            </video>
+          </figure>
+        </div>
+      </section>
+
+      <section class="kpis" aria-label="Indicateurs clés">
+        <div class="container kpi-grid reveal">
+          <article>
+            <p class="kpi-value">25+</p>
+            <p class="kpi-label" data-i18n="kpi.1">ans d'expertise</p>
+          </article>
+          <article>
+            <p class="kpi-value">1,5M+</p>
+            <p class="kpi-label" data-i18n="kpi.2">personnes accompagnées</p>
+          </article>
+          <article>
+            <p class="kpi-value">100+</p>
+            <p class="kpi-label" data-i18n="kpi.3">partenaires</p>
+          </article>
+          <article>
+            <p class="kpi-value">34</p>
+            <p class="kpi-label" data-i18n="kpi.4">collaborateurs</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="trust-band">
+        <div class="container reveal">
+          <h2 class="trust-title" data-i18n="trust.title">Ils nous font confiance :</h2>
+          <div id="logo-marquee" class="logo-marquee" aria-label="Bandeau de logos partenaires" data-logos-src="assets/images/logos/logos.json"></div>
+        </div>
+      </section>
+
+      <section class="distribution-band">
+        <div class="container reveal">
+          <h2 class="distribution-title" data-i18n="distribution.title">
+            Des partenaires de diffusion dans toute l'Europe, et au delà
+          </h2>
+          <div class="distribution-layout">
+            <div class="distribution-lines">
+              <p data-i18n="distribution.l1">Réseau international numéro 1</p>
+              <p data-i18n="distribution.l2">Réseau international numéro 2</p>
+              <p data-i18n="distribution.l3">Alliance internationale numéro 1</p>
+              <p data-i18n="distribution.l4">Alliance internationale numéro 2</p>
+            </div>
+            <figure class="distribution-map">
+              <img src="assets/images/europe.png" alt="Carte de diffusion en Europe" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-light">
+        <div class="container">
+          <p class="section-chip reveal" data-i18n="missions.label">Nos missions</p>
+          <h2 class="section-title reveal" data-i18n="missions.title">Trois pôles, une ambition</h2>
+
+          <div class="mission-grid">
+            <article class="mission-card hover-tilt reveal">
+              <figure><img src="assets/images/image-1.jpeg" alt="Internet Sans Crainte" /></figure>
+              <div class="mission-content">
+                <p class="mission-tag" data-i18n="missions.tag1">Sensibilisation</p>
+                <h3 data-i18n="missions.h1">Internet Sans Crainte</h3>
+                <p data-i18n="missions.p1">
+                  Ateliers, modules et ressources pédagogiques pour sensibiliser enfants, parents et enseignants aux
+                  bons usages d'Internet.
+                </p>
+                <a class="mission-link" href="internet-sans-crainte.html" data-i18n="missions.link">Découvrir</a>
+              </div>
+            </article>
+
+            <article class="mission-card hover-tilt reveal">
+              <figure><img src="assets/images/image-3.jpeg" alt="Nos autres ressources" /></figure>
+              <div class="mission-content">
+                <p class="mission-tag" data-i18n="missions.tag2">Éducation</p>
+                <h3 data-i18n="missions.h2">Nos autres ressources</h3>
+                <p data-i18n="missions.p2">
+                  Hello English, Inclusive, Wonder Sciences: guides, vidéos et kits pédagogiques accessibles à tous.
+                </p>
+                <a class="mission-link" href="autres-ressources.html" data-i18n="missions.link">Découvrir</a>
+              </div>
+            </article>
+
+            <article class="mission-card hover-tilt reveal">
+              <figure><img src="assets/images/image-2.jpeg" alt="Agence CitizenTech" /></figure>
+              <div class="mission-content">
+                <p class="mission-tag" data-i18n="missions.tag3">Professionnel</p>
+                <h3 data-i18n="missions.h3">Agence</h3>
+                <p data-i18n="missions.p3">
+                  Formations sur mesure, conseil, conférences et production de contenus pour EDF, SNCF, Amazon,
+                  Samsung et d'autres organisations.
+                </p>
+                <a class="mission-link" href="agence.html" data-i18n="missions.link">Découvrir</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="banner">
+        <div class="container banner-content reveal">
+          <p class="section-chip" data-i18n="testi.label">Verbatims</p>
+          <h2 data-i18n="testi.title">Ce qu'ils disent de nous</h2>
+          <p class="verbatim-intro" data-i18n="testi.intro">Quelques retours d'expérience de nos utilisateurs.</p>
+          <div class="verbatim-grid">
+            <article class="verbatim-card">
+              <p data-i18n="testi.q1">« C'est de la bombe bébé. »</p>
+              <p class="verbatim-author" data-i18n="testi.a1">Margot</p>
+            </article>
+            <article class="verbatim-card">
+              <p data-i18n="testi.q2">« Le meilleur programme que j'ai pu tester de toute ma vie. »</p>
+              <p class="verbatim-author" data-i18n="testi.a2">Robin</p>
+            </article>
+            <article class="verbatim-card">
+              <p data-i18n="testi.q3">« Tous mes élèves ont changé de comportement immédiatement après avoir utilisé cette ressource. »</p>
+              <p class="verbatim-author" data-i18n="testi.a3">Leyla</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-light">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-chip" data-i18n="news.label">Actualités</p>
+            <a class="news-link" href="actualites.html" data-i18n="news.all">Toutes les news</a>
+          </div>
+          <h2 class="section-title reveal" data-i18n="news.title">Dernières nouvelles</h2>
+
+          <div class="news-grid">
+            <article class="news-card hover-tilt reveal">
+              <p class="news-meta"><span data-i18n="news.type1">Programme</span> · 15 sep. 2024</p>
+              <h3 data-i18n="news.h1">Lancement de la nouvelle saison Internet Sans Crainte 2024-2025</h3>
+              <p data-i18n="news.p1">De nouveaux modules sur l'IA et la désinformation renforcent le programme.</p>
+              <a href="actualites.html" data-i18n="news.read">Lire la suite</a>
+            </article>
+            <article class="news-card hover-tilt reveal">
+              <p class="news-meta"><span data-i18n="news.type2">Événement</span> · 3 oct. 2024</p>
+              <h3 data-i18n="news.h2">CitizenTech partenaire du Forum Éducation & Numérique</h3>
+              <p data-i18n="news.p2">Deux journées d'échanges autour des pratiques pédagogiques numériques.</p>
+              <a href="actualites.html" data-i18n="news.read">Lire la suite</a>
+            </article>
+            <article class="news-card featured hover-tilt reveal">
+              <p class="news-meta"><span data-i18n="news.type3">Ressource</span> · 22 oct. 2024</p>
+              <h3 data-i18n="news.h3">Nouveau guide: réseaux sociaux et parentalité numérique</h3>
+              <p data-i18n="news.p3">Un guide pratique pour aider les familles à accompagner les usages quotidiens.</p>
+              <a href="actualites.html" data-i18n="news.read">Lire la suite</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="cta">
+        <div class="container cta-content reveal">
+          <h2 data-i18n="cta.title">Agissons ensemble</h2>
+          <p data-i18n="cta.copy">
+            Enseignant, parent, responsable associatif ou entreprise: nous construisons avec vous la bonne réponse.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="agence.html#contact" data-i18n="cta.cta1">Nous contacter</a>
+            <a class="btn btn-outline" href="qui-sommes-nous.html" data-i18n="cta.cta2">Qui sommes-nous</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="footer-top">
+        <div class="container footer-grid">
+          <div>
+            <div class="brand footer-brand">
+              <span class="brand-mark">CT</span>
+              <span class="brand-text">CitizenTech</span>
+            </div>
+            <p data-i18n="footer.pitch">Éduquer, sensibiliser et accompagner pour un numérique responsable.</p>
+          </div>
+          <div>
+            <p class="footer-title" data-i18n="footer.col1">Nos actions</p>
+            <a href="internet-sans-crainte.html" data-i18n="footer.l1">Internet Sans Crainte</a>
+            <a href="autres-ressources.html" data-i18n="footer.l2">Autres ressources</a>
+            <a href="agence.html" data-i18n="footer.l3">Agence</a>
+          </div>
+          <div>
+            <p class="footer-title" data-i18n="footer.col2">À propos</p>
+            <a href="qui-sommes-nous.html" data-i18n="footer.l4">Qui sommes-nous</a>
+            <a href="actualites.html" data-i18n="footer.l5">Actualités</a>
+            <a href="agence.html#contact" data-i18n="footer.l6">Nous contacter</a>
+          </div>
+          <div>
+            <p class="footer-title" data-i18n="footer.col3">Légal</p>
+            <a href="#" data-i18n="footer.l7">Mentions légales</a>
+            <a href="#" data-i18n="footer.l8">Politique de confidentialité</a>
+            <a href="#" data-i18n="footer.l9">Accessibilité</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-bottom">
+        <p data-i18n="footer.copy">© 2026 CitizenTech. Tous droits réservés.</p>
+        <p>X · LinkedIn · YouTube · Facebook</p>
+      </div>
+    </footer>
+
+    <script src="scripts/i18n.js"></script>
+    <script src="scripts/logos.js"></script>
+    <script src="scripts/effects.js"></script>
+  </body>
+</html>

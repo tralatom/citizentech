@@ -1,0 +1,17 @@
+[
+  { "src": "assets/images/logos/IBM.jpg", "alt": "IBM", "scale": 1.05 },
+  { "src": "assets/images/logos/AXA.svg", "alt": "AXA", "scale": 1.05 },
+  { "src": "assets/images/logos/Amazon.svg", "alt": "Amazon", "scale": 1.0 },
+  { "src": "assets/images/logos/AWS.svg.png", "alt": "Amazon Web Services", "scale": 1.05 },
+  { "src": "assets/images/logos/Apple.svg", "alt": "Apple", "scale": 1.25 },
+  { "src": "assets/images/logos/Bayard.png", "alt": "Bayard", "scale": 1.0 },
+  { "src": "assets/images/logos/Bouygues.png", "alt": "Bouygues", "scale": 1.0 },
+  { "src": "assets/images/logos/Canal+.png", "alt": "Canal+", "scale": 1.0 },
+  { "src": "assets/images/logos/EDF.svg", "alt": "EDF", "scale": 1.05 },
+  { "src": "assets/images/logos/MAIF.svg", "alt": "MAIF", "scale": 1.0 },
+  { "src": "assets/images/logos/Orange.svg", "alt": "Orange", "scale": 1.1 },
+  { "src": "assets/images/logos/SNCF.svg", "alt": "SNCF", "scale": 1.05 },
+  { "src": "assets/images/logos/Samsung.svg", "alt": "Samsung", "scale": 1.0 },
+  { "src": "assets/images/logos/Sante_Publique_France.svg", "alt": "Sante Publique France", "scale": 0.92 },
+  { "src": "assets/images/logos/Airbus.png", "alt": "Airbus", "scale": 1.65 }
+]

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Actualités | CitizenTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="CitizenTech"><span class="brand-mark">CT</span><span class="brand-text">CitizenTech</span></a>
+        <button class="mobile-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="internet-sans-crainte.html" data-i18n="nav.isc">Internet Sans Crainte</a>
+          <a href="autres-ressources.html" data-i18n="nav.catalog">STEM et autres programmes</a>
+          <a href="agence.html" data-i18n="nav.agency">Agence</a>
+          <span class="nav-split" aria-hidden="true"></span>
+          <a class="nav-secondary" href="actualites.html" data-i18n="nav.news">Actualités</a>
+          <a class="nav-secondary" href="qui-sommes-nous.html" data-i18n="nav.about">Qui sommes-nous</a>
+        </nav>
+        <div class="nav-right">
+          <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language"><span data-i18n="lang.label">EN</span></button>
+          <a href="agence.html#contact" class="btn btn-nav" data-i18n="nav.contact">Nous contacter</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-content">
+        <div class="container">
+          <p class="page-chip reveal" data-i18n="news.label">Actualités</p>
+          <h1 class="reveal" data-i18n="page.news.title">Dernières nouvelles</h1>
+          <p class="page-lead reveal" data-i18n="page.news.lead">Les dernières annonces, événements et ressources publiées par CitizenTech.</p>
+
+          <div class="news-grid">
+            <article class="news-card hover-tilt reveal">
+              <p class="news-meta"><span data-i18n="news.type1">Programme</span> · 15 sep. 2024</p>
+              <h3 data-i18n="news.h1">Lancement de la nouvelle saison Internet Sans Crainte 2024-2025</h3>
+              <p data-i18n="news.p1">De nouveaux modules sur l'IA et la désinformation renforcent le programme.</p>
+              <a href="#" data-i18n="news.read">Lire la suite</a>
+            </article>
+            <article class="news-card hover-tilt reveal">
+              <p class="news-meta"><span data-i18n="news.type2">Événement</span> · 3 oct. 2024</p>
+              <h3 data-i18n="news.h2">CitizenTech partenaire du Forum Éducation & Numérique</h3>
+              <p data-i18n="news.p2">Deux journées d'échanges autour des pratiques pédagogiques numériques.</p>
+              <a href="#" data-i18n="news.read">Lire la suite</a>
+            </article>
+            <article class="news-card featured hover-tilt reveal">
+              <p class="news-meta"><span data-i18n="news.type3">Ressource</span> · 22 oct. 2024</p>
+              <h3 data-i18n="news.h3">Nouveau guide: réseaux sociaux et parentalité numérique</h3>
+              <p data-i18n="news.p3">Un guide pratique pour aider les familles à accompagner les usages quotidiens.</p>
+              <a href="#" data-i18n="news.read">Lire la suite</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-bottom"><p data-i18n="footer.copy">© 2026 CitizenTech. Tous droits réservés.</p><p>X · LinkedIn · YouTube · Facebook</p></div></footer>
+    <script src="scripts/i18n.js"></script><script src="scripts/effects.js"></script>
+  </body>
+</html>
